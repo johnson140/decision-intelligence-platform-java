@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: decision_platform_intelligence
+
+  datasource:
+    url: "${DB_URL:jdbc:postgresql://localhost:5432/decision_intelligence_db}"
+    username: "${DB_USERNAME:postgres}"
+    password: "${DB_PASSWORD}"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+    properties:
+      hibernate:
+        format_sql: true
+
+
+
+
